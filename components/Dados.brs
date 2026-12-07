@@ -29,7 +29,8 @@ sub Dd_Iniciar()
     m.arteTask.observeField("arte", "onArte")
     m.arteTask.control = "RUN"
     j = invalid
-    if CreateObject("roFileSystem").Exists("cachefs:/tv/epg.json") then j = ParseJson(ReadAsciiFile("cachefs:/tv/epg.json"))
+    txt = ReadAsciiFile("cachefs:/tv/epg.json")
+    if txt <> "" then j = ParseJson(txt)
     if type(j) = "roAssociativeArray" and Str_Of(j.dir) <> "" then Dd_EpgMeta(j)
 end sub
 

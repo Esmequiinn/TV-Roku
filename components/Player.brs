@@ -220,7 +220,7 @@ sub Pl_IniciarOpcao()
     alvo = t.u
     if t.px
         m.server.hlsp = { headers: cab }
-        alvo = "http://127.0.0.1:8888/hlsp/p?u=" + CreateObject("roUrlTransfer").Escape(t.u)
+        alvo = "http://127.0.0.1:8888/hlsp/p?u=" + t.u.EncodeUriComponent()
     end if
     ct = CreateObject("roSGNode", "ContentNode")
     ct.url = alvo
