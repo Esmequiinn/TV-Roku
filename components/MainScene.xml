@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component name="MainScene" extends="Scene">
+    <interface>
+        <field id="sair" type="boolean" alwaysNotify="true" />
+    </interface>
+    <script type="text/brightscript" uri="pkg:/components/Comum.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Stp.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Texto.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Cfg.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Ui.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Dados.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Inicio.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Player.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Ajustes.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Overlays.brs" />
+    <script type="text/brightscript" uri="pkg:/components/App.brs" />
+</component>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component name="Logo" extends="Group">
+    <interface>
+        <field id="uri" type="string" onChange="mudou" />
+        <field id="nome" type="string" onChange="mudou" />
+        <field id="w" type="float" onChange="medir" />
+        <field id="h" type="float" onChange="medir" />
+        <field id="a" type="float" value="1.0" onChange="medir" />
+    </interface>
+    <script type="text/brightscript" uri="pkg:/components/Comum.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Texto.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Ui.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Logo.brs" />
+</component>

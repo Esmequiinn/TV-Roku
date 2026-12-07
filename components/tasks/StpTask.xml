@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component name="StpTask" extends="Task">
+    <interface>
+        <field id="tok" type="string" />
+        <field id="res" type="assocarray" />
+    </interface>
+    <script type="text/brightscript" uri="pkg:/components/Comum.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Stp.brs" />
+    <script type="text/brightscript" uri="pkg:/components/tasks/StpTask.brs" />
+</component>

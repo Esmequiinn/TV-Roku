@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component name="ServerTask" extends="Task">
+    <interface>
+        <field id="status" type="string" />
+        <field id="hlsp" type="assocarray" />
+        <field id="campo" type="assocarray" />
+        <field id="textos" type="assocarray" />
+        <field id="texto" type="assocarray" alwaysNotify="true" />
+    </interface>
+    <script type="text/brightscript" uri="pkg:/components/Comum.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Hlsp.brs" />
+    <script type="text/brightscript" uri="pkg:/components/tasks/ServerTask.brs" />
+</component>

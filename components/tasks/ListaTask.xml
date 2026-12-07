@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component name="ListaTask" extends="Task">
+    <interface>
+        <field id="pedido" type="assocarray" />
+        <field id="estado" type="string" alwaysNotify="true" />
+        <field id="bytes" type="integer" />
+        <field id="erro" type="string" />
+        <field id="res" type="assocarray" alwaysNotify="true" />
+    </interface>
+    <script type="text/brightscript" uri="pkg:/components/Comum.brs" />
+    <script type="text/brightscript" uri="pkg:/components/Stp.brs" />
+    <script type="text/brightscript" uri="pkg:/components/tasks/ListaTask.brs" />
+</component>
